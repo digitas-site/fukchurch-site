@@ -179,7 +179,7 @@ def about(tpl: str) -> str:
 <div class="ab-hd"><span class="en split">Our Family</span><h2>教団と地方会<span class="kr">교단과 지방회</span></h2></div>
 <div class="ab-body">
 <div class="org">
-<div class="org-card rv"><span class="en">KCCJ</span><h3>{e(c["denomination"]["ja"])}</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">{e(c["denomination"]["ko"])}</p>
+<div class="org-card rv"><span class="en" style="display:flex;align-items:center;gap:14px"><img src="assets/img/kccj-emblem.webp" alt="在日大韓基督教会の紋章" width="97" height="120" style="width:auto;height:44px" loading="lazy" decoding="async">KCCJ</span><h3>{e(c["denomination"]["ja"])}</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">{e(c["denomination"]["ko"])}</p>
 <p class="body">1908年の東京での教会設立に始まり、戦後に新たな歩みを始めた教団です。マイノリティとしての歩み、教派をこえた交わり、多様性を大切にしています。<span class="ko">1908년 도쿄에서의 교회 설립으로 시작되어, 전후에 새로운 출발을 한 교단입니다. 소수자로서의 걸음, 교파를 넘어선 교제, 다양성을 소중히 여깁니다.</span></p>
 {more(c["denomination"]["urls"]["kccj"], "教団のサイト", ext=True)}</div>
 <div class="org-card rv"><span class="en">Seinan</span><h3>{e(c["denomination"]["regional"]["ja"])}</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">{e(c["denomination"]["regional"]["ko"])}</p>

@@ -92,13 +92,13 @@
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/logo_kccj.jpg",
       "seen_on": "教会紹介",
       "suggest": "教団ロゴ（掲載は教団規定を確認）",
-      "status": "小さすぎるため未使用"
+      "status": "未使用。代わりに依頼者から受け取った紋章（144×183）を背景透過して site/assets/img/kccj-emblem.* に保存し使用中（2026-12-16）"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/elementor/thumbs/logo-rj01tpdl0r4msrr40wtsvsstmlu5s759g33lia1hw8.png",
       "seen_on": "ヘッダー",
       "suggest": "教会ロゴ（新デザインで使うか要相談）",
-      "status": "小さすぎるため未使用"
+      "status": "未使用。代わりに依頼者から受け取った紋章（144×183）を背景透過して site/assets/img/kccj-emblem.* に保存し使用中（2026-12-16）"
     }
   ]
 }

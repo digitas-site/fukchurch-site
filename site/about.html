@@ -236,6 +236,14 @@ section{padding:clamp(96px,14vw,180px) 0}
 .loader .org{display:block;text-align:center;font-size:.5em;letter-spacing:.24em;color:var(--muted);margin-bottom:6px}
 .contact .big{color:var(--accent)}
 ::selection{background:#EBD9C2;color:var(--ink)}
+/* KCCJ emblem */
+.logo{flex-direction:row!important;align-items:center;gap:12px}
+.logo-txt{display:flex;flex-direction:column;line-height:1.4}
+.logo .emblem{width:auto;height:46px;flex:none}
+@media (max-width:900px){.logo .emblem{height:40px}.logo{gap:10px}}
+.loader .emblem{display:block;width:auto;height:44px;margin:0 auto 14px}
+.ft-brand{display:flex;gap:18px;align-items:flex-start}
+.ft-brand .emblem{width:auto;height:60px;flex:none;margin-top:4px}
 [data-magnetic]{display:inline-block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion: reduce){
 *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -309,12 +317,12 @@ section{padding:clamp(96px,14vw,180px) 0}
 </head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js');</script>
-<div class="loader" aria-hidden="true"><span><span class="org">在日大韓基督教会</span>福岡中央教会<span class="kr">재일대한기독교회 후쿠오카중앙교회</span></span></div>
+<div class="loader" aria-hidden="true"><span><img class="emblem" src="assets/img/kccj-emblem.webp" alt="" width="97" height="120" decoding="async"><span class="org">在日大韓基督教会</span>福岡中央教会<span class="kr">재일대한기독교회 후쿠오카중앙교회</span></span></div>
 <div class="cursor" aria-hidden="true"><span class="lbl"></span></div><div class="cursor-dot" aria-hidden="true"></div>
 
 <header class="hd" id="hd">
 <div class="hd-in">
-<a class="logo" href="index.html"><small class="org">在日大韓基督教会</small><b>福岡中央教会</b><small class="kr">재일대한기독교회 후쿠오카중앙교회</small></a>
+<a class="logo" href="index.html"><img class="emblem" src="assets/img/kccj-emblem.webp" alt="" width="97" height="120" decoding="async"><span class="logo-txt"><small class="org">在日大韓基督教会</small><b>福岡中央教会</b><small class="kr">재일대한기독교회 후쿠오카중앙교회</small></span></a>
 <nav class="gnav" aria-label="メインメニュー">
 <a class="en" href="index.html#about">About</a><a class="en" href="index.html#worship">Worship</a><a class="en" href="index.html#message">Message</a><a class="en" href="index.html#access">Access</a>
 </nav>
@@ -382,7 +390,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 <div class="ab-hd"><span class="en split">Our Family</span><h2>教団と地方会<span class="kr">교단과 지방회</span></h2></div>
 <div class="ab-body">
 <div class="org">
-<div class="org-card rv"><span class="en">KCCJ</span><h3>在日大韓基督教会（KCCJ）</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">재일대한기독교회</p>
+<div class="org-card rv"><span class="en" style="display:flex;align-items:center;gap:14px"><img src="assets/img/kccj-emblem.webp" alt="在日大韓基督教会の紋章" width="97" height="120" style="width:auto;height:44px" loading="lazy" decoding="async">KCCJ</span><h3>在日大韓基督教会（KCCJ）</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">재일대한기독교회</p>
 <p class="body">1908年の東京での教会設立に始まり、戦後に新たな歩みを始めた教団です。マイノリティとしての歩み、教派をこえた交わり、多様性を大切にしています。<span class="ko">1908년 도쿄에서의 교회 설립으로 시작되어, 전후에 새로운 출발을 한 교단입니다. 소수자로서의 걸음, 교파를 넘어선 교제, 다양성을 소중히 여깁니다.</span></p>
 <a class="more rv" href="https://kccj.jp" target="_blank" rel="noopener"><span>教団のサイト</span><span class="circ"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a></div>
 <div class="org-card rv"><span class="en">Seinan</span><h3>西南地方会</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">서남지방회</p>
@@ -417,11 +425,13 @@ section{padding:clamp(96px,14vw,180px) 0}
 <div class="ft-bg"><div class="on"><img src="assets/photos/sanctuary.webp" alt="" width="1600" height="1067" decoding="async" loading="lazy"></div><div class=""><img src="assets/photos/exterior.webp" alt="" width="1024" height="797" decoding="async" loading="lazy"></div></div>
 <div class="wrap ft-in">
 <div class="ft-top">
+<div class="ft-brand"><img class="emblem" src="assets/img/kccj-emblem.webp" alt="在日大韓基督教会の紋章" width="97" height="120" decoding="async">
 <div style="display:flex;flex-direction:column;gap:8px">
 <span style="font-size:13px;letter-spacing:.22em;color:var(--muted)">在日大韓基督教会</span>
 <span style="font-size:22px;letter-spacing:.16em;margin-top:-6px">福岡中央教会</span>
 <span class="kr" style="font-size:14px;color:var(--muted)">재일대한기독교회 후쿠오카중앙교회</span>
 <span style="font-size:14px;color:var(--muted);line-height:2">〒810-0072 福岡市中央区長浜3丁目1-8<br>TEL 092-707-1721</span>
+</div>
 </div>
 <nav aria-label="フッターメニュー">
 <a class="en" href="index.html#about">About</a><a class="en" href="index.html#worship">Worship</a><a class="en" href="index.html#features">Welcome</a><a class="en" href="index.html#message">Message</a><a class="en" href="index.html#pastor">Greeting</a><a class="en" href="about.html">History</a><a class="en" href="index.html#access">Access</a>
