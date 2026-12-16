@@ -148,7 +148,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 .feat-list .num{font-family:'Marcellus',serif;font-size:28px;color:var(--muted);transition:color .4s}
 .feat-list .t{font-size:clamp(18px,2vw,22px);font-weight:700;letter-spacing:.08em}
 .feat-list .d{grid-column:2;color:var(--muted);font-size:15px;max-height:0;overflow:hidden;opacity:0;transition:max-height .8s cubic-bezier(.2,.8,.2,1),opacity .6s}
-.feat-list li.on .d{max-height:200px;opacity:1}
+.feat-list li.on .d{max-height:360px;opacity:1}
 .feat-list li.on .num{color:var(--accent)}
 .feat-imgs{position:sticky;top:120px;aspect-ratio:4/3;overflow:hidden}
 .feat-imgs>div{position:absolute;inset:0;opacity:0;transform:scale(1.06);transition:opacity 1s,transform 1.6s cubic-bezier(.2,.8,.2,1)}
@@ -162,7 +162,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 .ws-card .en{font-size:clamp(28px,3vw,40px);line-height:1.2}
 .ws-card h3{margin:0;font-size:20px;letter-spacing:.1em}
 .ws-list{margin:0;border-top:1px solid var(--line)}
-.ws-list div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ws-list div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .ws-list dt{color:var(--muted)}.ws-list dd{margin:0;font-family:'Marcellus',serif;font-size:19px}
 
 /* message carousel */
@@ -219,6 +219,13 @@ section{padding:clamp(96px,14vw,180px) 0}
 .sns a:hover{background:#F2EEE7;color:#24221F}
 .ft small{opacity:.7}
 
+.ko{display:block;font-family:'Noto Sans KR',sans-serif;font-size:.88em;color:var(--muted);letter-spacing:.02em;line-height:1.9;margin-top:.35em}
+.sec-hd h2 .kr,.ab-hd h2 .kr{margin-left:14px;letter-spacing:.04em}
+.lead-ko{font-family:'Noto Sans KR',sans-serif;font-size:clamp(16px,1.6vw,19px);color:var(--muted);letter-spacing:.04em;line-height:1.8;margin:10px 0 0}
+.body.kr,.body .kr{letter-spacing:.02em}
+.menu li a .kr{font-size:14px;color:var(--muted);display:inline-block;white-space:nowrap}
+.feat-list .t .ko{font-weight:500;font-size:.78em;letter-spacing:.04em}
+.loader span .kr{display:block;text-align:center;font-size:.55em;color:var(--muted);margin-top:6px}
 [data-magnetic]{display:inline-block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion: reduce){
 *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -229,7 +236,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 </head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js');</script>
-<div class="loader" aria-hidden="true"><span>福岡中央教会</span></div>
+<div class="loader" aria-hidden="true"><span>福岡中央教会<span class="kr">후쿠오카중앙교회</span></span></div>
 <div class="cursor" aria-hidden="true"><span class="lbl"></span></div><div class="cursor-dot" aria-hidden="true"></div>
 
 <header class="hd on-hero" id="hd">
@@ -244,13 +251,13 @@ section{padding:clamp(96px,14vw,180px) 0}
 
 <div class="menu" id="menu" aria-hidden="true">
 <div class="wrap"><ul>
-<li><a href="#about"><span class="en">About</span><span>教会について</span></a></li>
-<li><a href="#features"><span class="en">Welcome</span><span>初めての方へ</span></a></li>
-<li><a href="#worship"><span class="en">Worship</span><span>礼拝のご案内</span></a></li>
-<li><a href="#message"><span class="en">Message</span><span>説教</span></a></li>
-<li><a href="#pastor"><span class="en">Greeting</span><span>牧師より</span></a></li>
-<li><a href="about.html#history"><span class="en">History</span><span>教会の歩み</span></a></li>
-<li><a href="#access"><span class="en">Access</span><span>アクセス</span></a></li>
+<li><a href="#about"><span class="en">About</span><span>教会について　<span class="kr">교회 소개</span></span></a></li>
+<li><a href="#features"><span class="en">Welcome</span><span>初めての方へ　<span class="kr">처음 오신 분께</span></span></a></li>
+<li><a href="#worship"><span class="en">Worship</span><span>礼拝のご案内　<span class="kr">예배 안내</span></span></a></li>
+<li><a href="#message"><span class="en">Message</span><span>説教　<span class="kr">설교</span></span></a></li>
+<li><a href="#pastor"><span class="en">Greeting</span><span>牧師より　<span class="kr">목사 인사말</span></span></a></li>
+<li><a href="about.html#history"><span class="en">History</span><span>教会の歩み　<span class="kr">교회 연혁</span></span></a></li>
+<li><a href="#access"><span class="en">Access</span><span>アクセス　<span class="kr">오시는 길</span></span></a></li>
 </ul></div>
 </div>
 
@@ -268,12 +275,14 @@ section{padding:clamp(96px,14vw,180px) 0}
 
 <section id="about">
 <div class="wrap">
-<div class="sec-hd"><span class="en split">About</span><h2>教会について</h2></div>
+<div class="sec-hd"><span class="en split">About</span><h2>教会について<span class="kr">교회 소개</span></h2></div>
 <div class="about-grid">
 <div class="about-text">
 <p class="lead split">ふたつのことばで、<br>ひとつの礼拝を。</p>
+<p class="lead-ko rv">두 언어로, 하나의 예배를.</p>
 <p class="lead-en en rv">Two languages, one worship.</p>
 <p class="body rv">福岡中央教会は、在日大韓基督教会総会・西南地方会に属する教会です。1985年7月7日の創立から、天神のほど近く、長浜の街角で礼拝をささげてきました。日本で生まれ育った方、韓国から来られた方、日本国籍の方。さまざまな背景を持つ人々が、韓国語と日本語の説教に耳を傾け、ともに祈っています。</p>
+<p class="body kr rv">후쿠오카중앙교회는 재일대한기독교회 총회 서남지방회에 속한 교회입니다. 1985년 7월 7일 창립 이래, 텐진에서 가까운 나가하마에서 예배를 드려 왔습니다. 일본에서 나고 자란 분, 한국에서 오신 분, 일본 국적을 가진 분 등 다양한 배경을 가진 사람들이 한국어와 일본어 설교에 귀 기울이며 함께 기도하고 있습니다.</p>
 <a class="more rv" href="about.html"><span>View more</span><span class="circ"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
 </div>
 <div class="about-img1 curtain" data-parallax="-0.08"><svg role="img" aria-label="教会の外観のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#D7E3EA"/><rect x="250" y="160" width="300" height="340" fill="#F4F0E8"/><polygon points="230,170 400,60 570,170" fill="#B89B80"/><rect x="360" y="370" width="80" height="130" rx="40" fill="#9C7F63"/></svg></div>
@@ -284,14 +293,15 @@ section{padding:clamp(96px,14vw,180px) 0}
 
 <section class="feat" id="features">
 <div class="wrap">
-<div class="sec-hd"><span class="en split">Welcome</span><h2>初めての方へ</h2></div>
+<div class="sec-hd"><span class="en split">Welcome</span><h2>初めての方へ<span class="kr">처음 오신 분께</span></h2></div>
 <div class="feat-grid">
 <div>
-<p class="lead split" style="margin-bottom:40px">教会が初めての方も、<br>どうぞそのままで。</p>
+<p class="lead split">教会が初めての方も、<br>どうぞそのままで。</p>
+<p class="lead-ko rv" style="margin-bottom:40px">교회가 처음이신 분도, 있는 모습 그대로 오세요.</p>
 <ul class="feat-list">
-<li class="on"><button type="button" data-feat="0"><span class="num">01</span><span class="t">ことばの心配はいりません</span><span class="d">説教は韓国語と日本語の両方で行っています。どちらのことばの方も、安心して礼拝に加われます。</span></button></li>
-<li><button type="button" data-feat="1"><span class="num">02</span><span class="t">さまざまな人が、ともに</span><span class="d">日本生まれの方、韓国から来られた方、日本国籍の方。背景の異なる人々が、同じ礼拝堂に集っています。</span></button></li>
-<li><button type="button" data-feat="2"><span class="num">03</span><span class="t">1985年から、この街で</span><span class="d">1985年7月7日に創立。40年近く、福岡の街とともに歩んできた教会です。</span></button></li>
+<li class="on"><button type="button" data-feat="0"><span class="num">01</span><span class="t">ことばの心配はいりません<span class="ko">언어 걱정은 하지 않으셔도 됩니다</span></span><span class="d">説教は韓国語と日本語の両方で行っています。どちらのことばの方も、安心して礼拝に加われます。<span class="ko">설교는 한국어와 일본어 두 언어로 진행됩니다. 어느 언어를 쓰시는 분이든 안심하고 예배에 함께하실 수 있습니다.</span></span></button></li>
+<li><button type="button" data-feat="1"><span class="num">02</span><span class="t">さまざまな人が、ともに<span class="ko">다양한 사람들이 함께</span></span><span class="d">日本生まれの方、韓国から来られた方、日本国籍の方。背景の異なる人々が、同じ礼拝堂に集っています。<span class="ko">일본에서 태어난 분, 한국에서 오신 분, 일본 국적을 가진 분. 서로 다른 배경을 가진 사람들이 같은 예배당에 모입니다.</span></span></button></li>
+<li><button type="button" data-feat="2"><span class="num">03</span><span class="t">1985年から、この街で<span class="ko">1985년부터, 이 거리에서</span></span><span class="d">1985年7月7日に創立。40年近く、福岡の街とともに歩んできた教会です。<span class="ko">1985년 7월 7일 창립. 40년 가까이 후쿠오카의 거리와 함께 걸어온 교회입니다.</span></span></button></li>
 </ul>
 </div>
 <div class="feat-imgs curtain"><div class="on"><svg role="img" aria-label="日本語と韓国語の聖書のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#E8EEF2"/><rect x="140" y="180" width="520" height="260" rx="10" fill="#FFFFFF"/><path d="M200 250h180M200 300h150M200 350h170M440 250h160M440 300h140M440 350h150" stroke="#C9B89E" stroke-width="14" stroke-linecap="round"/><path d="M400 180v260" stroke="#E2D6C3" stroke-width="6"/></svg></div><div class=""><svg role="img" aria-label="さまざまな人のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#F2EBDF"/><g transform="translate(220 240) scale(2)"><rect x="-22" y="18" width="44" height="64" rx="22" fill="#8FA3B8"/><circle r="17" fill="#EBCDAF"/><path d="M-17 -3a17 17 0 0 1 34 0q-17-8-34 0z" fill="#3A2E26"/></g><g transform="translate(400 220) scale(2.2)"><rect x="-22" y="18" width="44" height="64" rx="22" fill="#C79B7A"/><circle r="17" fill="#EBCDAF"/><path d="M-17 -3a17 17 0 0 1 34 0q-17-8-34 0z" fill="#2B2B2B"/></g><g transform="translate(580 240) scale(2)"><rect x="-22" y="18" width="44" height="64" rx="22" fill="#9DB08F"/><circle r="17" fill="#EBCDAF"/><path d="M-17 -3a17 17 0 0 1 34 0q-17-8-34 0z" fill="#5A3A22"/></g></svg></div><div class=""><svg role="img" aria-label="長く続く教会のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#DCE6D6"/><rect x="300" y="200" width="200" height="260" fill="#F4F0E8"/><polygon points="280,210 400,120 520,210" fill="#B89B80"/><circle cx="620" cy="140" r="56" fill="#FBEFD3"/><path d="M0 460H800" stroke="#B7C6AE" stroke-width="20"/></svg></div></div>
@@ -301,20 +311,20 @@ section{padding:clamp(96px,14vw,180px) 0}
 
 <section id="worship">
 <div class="wrap">
-<div class="sec-hd"><span class="en split">Worship</span><h2>礼拝のご案内</h2></div>
-<p class="body rv" style="margin-bottom:48px">ご予約は必要ありません。時間になりましたら、そのままお入りください。</p>
+<div class="sec-hd"><span class="en split">Worship</span><h2>礼拝のご案内<span class="kr">예배 안내</span></h2></div>
+<p class="body rv" style="margin-bottom:48px">ご予約は必要ありません。時間になりましたら、そのままお入りください。<span class="ko">예약은 필요 없습니다. 시간에 맞춰 편하게 들어오세요.</span></p>
 <div class="ws-grid">
-<div class="ws-card rv"><span class="en">Sunday</span><h3>日曜日の礼拝</h3>
-<dl class="ws-list"><div><dt>主日礼拝 1部</dt><dd>9:30</dd></div><div><dt>教会学校</dt><dd>10:30</dd></div><div><dt>主日礼拝 2部</dt><dd>11:00</dd></div><div><dt>主日午後礼拝</dt><dd>13:30</dd></div></dl></div>
-<div class="ws-card rv"><span class="en">Weekdays</span><h3>平日・土曜の集会</h3>
-<dl class="ws-list"><div><dt>水曜礼拝</dt><dd>19:30</dd></div><div><dt>青年会礼拝（土曜）</dt><dd>19:30</dd></div><div><dt>早朝祈祷会（日・月休み）</dt><dd>5:30</dd></div></dl></div>
+<div class="ws-card rv"><span class="en">Sunday</span><h3>日曜日の礼拝<span class="ko">주일 예배</span></h3>
+<dl class="ws-list"><div><dt>主日礼拝 1部<span class="ko">주일 1부 예배</span></dt><dd>9:30</dd></div><div><dt>教会学校<span class="ko">교회학교</span></dt><dd>10:30</dd></div><div><dt>主日礼拝 2部<span class="ko">주일 2부 예배</span></dt><dd>11:00</dd></div><div><dt>主日午後礼拝<span class="ko">주일 오후 예배</span></dt><dd>13:30</dd></div></dl></div>
+<div class="ws-card rv"><span class="en">Weekdays</span><h3>平日・土曜の集会<span class="ko">주중・토요일 모임</span></h3>
+<dl class="ws-list"><div><dt>水曜礼拝<span class="ko">수요 예배</span></dt><dd>19:30</dd></div><div><dt>青年会礼拝（土曜）<span class="ko">청년회 예배 (토요일)</span></dt><dd>19:30</dd></div><div><dt>早朝祈祷会（日・月休み）<span class="ko">새벽 기도회 (주일・월요일 쉼)</span></dt><dd>5:30</dd></div></dl></div>
 </div>
 </div>
 </section>
 
 <section id="message" style="padding-bottom:clamp(96px,12vw,160px)">
 <div class="wrap msg-top">
-<div class="sec-hd"><span class="en split">Message</span><h2>今週の説教</h2></div>
+<div class="sec-hd"><span class="en split">Message</span><h2>今週の説教<span class="kr">이번 주 설교</span></h2></div>
 <a class="more" href="sermons.html" data-magnetic><span>View all</span><span class="circ"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
 </div>
 <div class="track" data-cursor="Drag"><!--SERMON-CARDS:START--><a class="card" href="sermons.html" data-cursor="Read">
@@ -340,14 +350,15 @@ section{padding:clamp(96px,14vw,180px) 0}
 <div class="wrap pastor-grid">
 <div class="pastor-img curtain"><svg role="img" aria-label="牧師の写真に差し替える位置のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#EDE5D8"/><g transform="translate(400 230) scale(3.4)"><rect x="-22" y="18" width="44" height="64" rx="22" fill="#7D8E7A"/><circle r="17" fill="#EBCDAF"/><path d="M-17 -3a17 17 0 0 1 34 0q-17-8-34 0z" fill="#2E2A26"/></g></svg></div>
 <div class="pastor-txt">
-<div class="sec-hd" style="margin:0"><span class="en split">Greeting</span><h2>牧師より</h2></div>
+<div class="sec-hd" style="margin:0"><span class="en split">Greeting</span><h2>牧師より<span class="kr">목사 인사말</span></h2></div>
 <p class="lead split">日本で暮らす、すべての方を<br>心から歓迎いたします。</p>
-<p class="body rv">福岡で教会を探している方は、ぜひ一度訪ねてみてください。礼拝堂でお会いできる日を、楽しみにお待ちしています。</p>
+<p class="lead-ko rv">일본에서 살아가는 모든 분을 진심으로 환영합니다.</p>
+<p class="body rv">福岡で教会を探している方は、ぜひ一度訪ねてみてください。礼拝堂でお会いできる日を、楽しみにお待ちしています。<span class="ko">후쿠오카에서 교회를 찾고 계신 분은 꼭 한번 방문해 주세요. 예배당에서 만나 뵐 날을 기다리겠습니다.</span></p>
 <p class="rv" style="margin:0">担任牧師　辛 治善 <span class="kr" style="color:var(--muted);margin-left:8px">신치선</span></p>
 <ul class="links rv">
-<li><a href="about.html#greeting"><span>牧師のごあいさつ</span><span class="en">→</span></a></li>
-<li><a href="about.html#history"><span>教会の歩み</span><span class="en">→</span></a></li>
-<li><a href="sermons.html"><span>説教ブログ</span><span class="en">→</span></a></li>
+<li><a href="about.html#greeting"><span>牧師のごあいさつ　<span class="kr" style="color:var(--muted)">목사 인사말</span></span><span class="en">→</span></a></li>
+<li><a href="about.html#history"><span>教会の歩み　<span class="kr" style="color:var(--muted)">교회 연혁</span></span><span class="en">→</span></a></li>
+<li><a href="sermons.html"><span>説教ブログ　<span class="kr" style="color:var(--muted)">설교 블로그</span></span><span class="en">→</span></a></li>
 </ul>
 </div>
 </div>
@@ -355,11 +366,11 @@ section{padding:clamp(96px,14vw,180px) 0}
 
 <section id="access">
 <div class="wrap">
-<div class="sec-hd"><span class="en split">Access</span><h2>アクセス</h2></div>
+<div class="sec-hd"><span class="en split">Access</span><h2>アクセス<span class="kr">오시는 길</span></h2></div>
 <div class="acc-grid">
 <div style="display:flex;flex-direction:column;gap:24px">
-<p class="lead rv" style="font-size:clamp(18px,2vw,22px)">〒810-0072<br>福岡県福岡市中央区長浜3丁目1-8</p>
-<dl class="ws-list rv"><div><dt>TEL</dt><dd><a href="tel:0927071721">092-707-1721</a></dd></div><div><dt>MAIL</dt><dd style="font-size:15px"><a href="mailto:fukuokachuochurch@gmail.com">fukuokachuochurch@gmail.com</a></dd></div><div><dt>最寄り駅</dt><dd style="font-size:15px">[駅名から徒歩◯分]</dd></div><div><dt>駐車場</dt><dd style="font-size:15px">[有無]</dd></div></dl>
+<p class="lead rv" style="font-size:clamp(18px,2vw,22px)">〒810-0072<br>福岡県福岡市中央区長浜3丁目1-8<span class="ko" style="font-size:.75em">후쿠오카현 후쿠오카시 주오구 나가하마 3초메 1-8</span></p>
+<dl class="ws-list rv"><div><dt>TEL</dt><dd><a href="tel:0927071721">092-707-1721</a></dd></div><div><dt>MAIL</dt><dd style="font-size:15px"><a href="mailto:fukuokachuochurch@gmail.com">fukuokachuochurch@gmail.com</a></dd></div><div><dt>最寄り駅<span class="ko">가까운 역</span></dt><dd style="font-size:15px">[駅名から徒歩◯分]</dd></div><div><dt>駐車場<span class="ko">주차장</span></dt><dd style="font-size:15px">[有無]</dd></div></dl>
 <a class="more rv" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%95%B7%E6%B5%9C3-1-8" target="_blank" rel="noopener" data-magnetic><span>Google Map</span><span class="circ"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
 </div>
 <div class="acc-map curtain"><svg role="img" aria-label="地図のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#E4EBDF"/><path d="M0 220H800M0 420H800M220 0V600M560 0V600" stroke="#FFFFFF" stroke-width="26"/><rect x="0" y="0" width="800" height="110" fill="#CFE0EA"/><path d="M380 330c0-50 80-50 80 0 0 40-40 80-40 80s-40-40-40-80z" fill="#B0634C"/><circle cx="420" cy="328" r="14" fill="#FFFFFF"/></svg></div>
@@ -370,7 +381,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 <div class="contact">
 <a href="mailto:fukuokachuochurch@gmail.com" data-cursor="Mail">
 <div class="big en" aria-hidden="true"><span>Get in Touch</span><span>Get in Touch</span><span>Get in Touch</span><span>Get in Touch</span></div>
-<p class="sub">お問い合わせ・初めての方のご相談はこちら</p>
+<p class="sub">お問い合わせ・初めての方のご相談はこちら<span class="ko">문의 및 처음 오시는 분의 상담은 이쪽으로</span></p>
 </a>
 </div>
 </main>
