@@ -20,7 +20,7 @@
 | `templates/sermon_page.html` | 説教ページのひな形 | `{{ARTICLE}}` などを build.py が埋める |
 | `data/church.json` | 現サイトから集めた事実（礼拝時間、住所、連絡先、SNS、牧師名など） | 取得日 2026-12-16 |
 | `data/history.json` | 沿革（1985〜2020） | 要確認事項あり（下記） |
-| `data/images.json` | 現サイトの写真URLと、使う場所の案 | 未ダウンロード |
+| `data/images.json` | 現サイトの写真URLと、使う場所の案 | 人の写っていない3枚（外観・礼拝堂正面・椅子）を `site/assets/photos/` に WebP で使用中。人が写る写真と牧師写真は了承待ち（各項目の status 参照） |
 | `data/legacy_sermons.json` | 旧「説教賛美」掲示板（103件）の情報 | 移行するか未定 |
 | `tools/transcribe.py` | 録音→文字起こし（faster-whisper、手元で処理） | 未実行（実音声でのテストが必要） |
 | `tools/build_about.py` | data/ → about.html と 404.html を生成 | 2026-12-16 作成 |

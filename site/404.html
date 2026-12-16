@@ -226,11 +226,16 @@ section{padding:clamp(96px,14vw,180px) 0}
 .menu li a .kr{font-size:14px;color:var(--muted);display:inline-block;white-space:nowrap}
 .feat-list .t .ko{font-weight:500;font-size:.78em;letter-spacing:.04em}
 .loader span .kr{display:block;text-align:center;font-size:.55em;color:var(--muted);margin-top:6px}
+/* photos */
+.slide img,.curtain img,.feat-imgs img,.ft-bg img,.card-img img{display:block;width:100%;height:100%;object-fit:cover}
+.slide img{transform:scale(1.12);transition:transform 8s linear}.slide.on img{transform:scale(1)}
+.curtain img{transform:scale(1.2);transition:transform 2s cubic-bezier(.2,.8,.2,1)}.curtain.in img{transform:scale(1)}
+.feat-imgs img{transform:none}
 [data-magnetic]{display:inline-block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion: reduce){
 *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 .rv,.split .ch>span{opacity:1!important;transform:none!important}.curtain::after{display:none}
-.slide svg{transform:none}
+.slide svg{transform:none}.slide img{transform:none}.curtain img{transform:none}
 }
 </style>
 <style>
@@ -332,7 +337,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 </main>
 
 <footer class="ft">
-<div class="ft-bg"><div class="on"><svg aria-hidden="true" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="1000" fill="#3B3F3C"/><circle cx="1200" cy="260" r="110" fill="#E9D7B5" opacity=".6"/><rect x="660" y="420" width="280" height="360" fill="#4D4B45"/><polygon points="630,430 800,290 970,430" fill="#57524A"/><rect x="760" y="520" width="80" height="140" rx="40" fill="#E7C27A" opacity=".85"/></svg></div><div class=""><svg aria-hidden="true" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="1000" fill="#36403E"/><circle cx="200" cy="200" r="4" fill="#F3E3BC" opacity=".7"/><circle cx="400" cy="120" r="4" fill="#F3E3BC" opacity=".7"/><circle cx="700" cy="260" r="4" fill="#F3E3BC" opacity=".7"/><circle cx="1000" cy="150" r="4" fill="#F3E3BC" opacity=".7"/><circle cx="1300" cy="300" r="4" fill="#F3E3BC" opacity=".7"/><circle cx="1450" cy="120" r="4" fill="#F3E3BC" opacity=".7"/><circle cx="900" cy="80" r="4" fill="#F3E3BC" opacity=".7"/><circle cx="300" cy="380" r="4" fill="#F3E3BC" opacity=".7"/><path d="M0 760Q800 640 1600 760V1000H0Z" fill="#2C3330"/></svg></div></div>
+<div class="ft-bg"><div class="on"><img src="assets/photos/sanctuary.webp" alt="" width="1600" height="1067" decoding="async" loading="lazy"></div><div class=""><img src="assets/photos/exterior.webp" alt="" width="1024" height="797" decoding="async" loading="lazy"></div></div>
 <div class="wrap ft-in">
 <div class="ft-top">
 <div style="display:flex;flex-direction:column;gap:8px">
