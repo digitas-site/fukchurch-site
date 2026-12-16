@@ -34,9 +34,7 @@
   "email": "fukuokachuochurch@gmail.com",
   "map_url": "https://share.google/84zyinBVIMUVmb944",
   "map_embed": "https://maps.google.com/maps?q=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%95%B7%E6%B5%9C3-1-8&t=m&z=18&output=embed&iwloc=near",
-  "access_unknown": [
-    "駐車場の有無（現サイトに記載なし）"
-  ],
+  "access_unknown": [],
   "schedule": [
     {
       "ja": "主日礼拝 1部",
@@ -153,5 +151,10 @@
     "source": "依頼者より（2026-12-16）"
   },
   "email_display": false,
-  "email_note": "依頼者の指示（2026-12-16）でサイト上にメールアドレスは表記しない"
+  "email_note": "依頼者の指示（2026-12-16）でサイト上にメールアドレスは表記しない",
+  "parking": {
+    "ja": "お近くのコインパーキングをご利用ください",
+    "ko": "가까운 코인 주차장을 이용해 주세요",
+    "source": "依頼者より（2026-12-16）"
+  }
 }

@@ -133,6 +133,7 @@ def about(tpl: str) -> str:
 <div><dt>集う人々<span class="ko">함께하는 사람들</span></dt><dd>{e(c["members_background"])}<span class="ko">일본에서 태어난 한국 국적의 분, 한국에서 오신 분, 일본 국적의 분 등</span></dd></div>
 <div><dt>所在地<span class="ko">주소</span></dt><dd>〒{e(c["address"]["postal"])} {e(c["address"]["ja"])}<br>TEL <a href="tel:{c["tel"].replace("-", "")}">{e(c["tel"])}</a></dd></div>
 <div><dt>最寄り駅<span class="ko">가까운 역</span></dt><dd>{e(c["nearest_station"]["ja"])}<span class="ko">{e(c["nearest_station"]["ko"])}</span><a href="{e(c["map_url"])}" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;border-bottom:1px solid currentColor;font-family:inherit">Googleマップで見る</a></dd></div>
+<div><dt>駐車場<span class="ko">주차장</span></dt><dd>{e(c["parking"]["ja"])}<span class="ko">{e(c["parking"]["ko"])}</span></dd></div>
 </dl>
 {more("index.html#worship", "礼拝のご案内　예배 안내")}
 </div>
