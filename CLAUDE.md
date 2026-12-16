@@ -14,7 +14,7 @@
 | 場所 | 中身 | 状態 |
 |---|---|---|
 | `site/index.html` | トップページ（モーション版） | 完成形のたたき台。写真はイラストの仮置き |
-| `site/sermons.html` | 説教ブログ（中身は [ ] の仮置き） | build.py が上書きする |
+| `site/sermons.html` | 説教ブログ（最新記事＋一覧） | build.py が上書きする。2026-12-16 表示確認用のサンプル3本（`content/sermons/2026-11-29/12-06/12-13.json`、`sample: true`）を掲載中。**本番公開前に削除**（json と `site/sermon-*.html`） |
 | `site/about.html` `site/404.html` | 教会紹介（概要・あいさつ・教団・年表）と404 | `tools/build_about.py` が data/ から生成。手で直さない |
 | `site/assets/img/kccj-emblem.*` | 在日大韓基督教会の紋章（依頼者提供、外側の背景のみ透過） | ヘッダー・読み込み画面・フッター・about の教団欄に表示。教団の一員である証として載せる |
 | `site/favicon-32.png` `favicon-48.png` `apple-touch-icon.png` | タブとホーム画面のアイコン（在日大韓基督教会の紋章） | 2026-12-16 依頼者の希望で仮の十字から紋章に変更 |
@@ -26,7 +26,7 @@
 | `data/legacy_sermons.json` | 旧「説教賛美」掲示板（103件）の情報 | 移行するか未定 |
 | `tools/transcribe.py` | 録音→文字起こし（faster-whisper、手元で処理） | 未実行（実音声でのテストが必要） |
 | `tools/build_about.py` | data/ → about.html と 404.html を生成 | 2026-12-16 作成 |
-| `tools/build.py` | 公開済み記事→ページ生成、トップのカード更新 | サンプルで動作確認済み |
+| `tools/build.py` | 公開済み記事→ページ生成、トップのカード更新 | 任意項目 `image`（カードと記事の写真）、`title_ko`、`scripture.text_ko`/`translation_ko`（聖句の日韓併記）、`sample`（サンプル表示）に対応 |
 | `tools/get_youtube_audio.sh` | 教会のYouTube配信から音声を取り出す | 未実行 |
 | `.claude/commands/sermon.md` | `/sermon`：説教の下書きを作る | |
 | `.claude/commands/publish-sermon.md` | `/publish-sermon`：確認済み記事を公開 | |
