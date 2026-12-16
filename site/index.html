@@ -193,7 +193,9 @@ section{padding:clamp(96px,14vw,180px) 0}
 /* access */
 .acc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}
 @media (max-width:900px){.acc-grid{grid-template-columns:1fr;gap:40px}}
-.acc-map{aspect-ratio:4/3;overflow:hidden}
+.acc-map{display:block;aspect-ratio:4/3;overflow:hidden}
+.ws-list dt{white-space:nowrap}
+@media (max-width:600px){#access .ws-list div{flex-direction:column;align-items:flex-start;gap:2px}#access .ws-list dd{text-align:left!important}}
 
 /* contact */
 .contact{padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -375,10 +377,10 @@ section{padding:clamp(96px,14vw,180px) 0}
 <div class="acc-grid">
 <div style="display:flex;flex-direction:column;gap:24px">
 <p class="lead rv" style="font-size:clamp(18px,2vw,22px)">〒810-0072<br>福岡県福岡市中央区長浜3丁目1-8<span class="ko" style="font-size:.75em">후쿠오카현 후쿠오카시 주오구 나가하마 3초메 1-8</span></p>
-<dl class="ws-list rv"><div><dt>TEL</dt><dd><a href="tel:0927071721">092-707-1721</a></dd></div><div><dt>MAIL</dt><dd style="font-size:15px"><a href="mailto:fukuokachuochurch@gmail.com">fukuokachuochurch@gmail.com</a></dd></div><div><dt>最寄り駅<span class="ko">가까운 역</span></dt><dd style="font-size:15px">[駅名から徒歩◯分]</dd></div><div><dt>駐車場<span class="ko">주차장</span></dt><dd style="font-size:15px">[有無]</dd></div></dl>
-<a class="more rv" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%95%B7%E6%B5%9C3-1-8" target="_blank" rel="noopener" data-magnetic><span>Google Map</span><span class="circ"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
+<dl class="ws-list rv"><div><dt>TEL</dt><dd><a href="tel:0927071721">092-707-1721</a></dd></div><div><dt>最寄り駅<span class="ko">가까운 역</span></dt><dd style="font-size:15px;text-align:right">地下鉄空港線「天神駅」から徒歩12分<span class="ko">지하철 공항선 텐진역에서 도보 12분</span></dd></div><div><dt>駐車場<span class="ko">주차장</span></dt><dd style="font-size:15px">[有無]</dd></div></dl>
+<a class="more rv" href="https://share.google/84zyinBVIMUVmb944" target="_blank" rel="noopener" data-magnetic><span>Google Map</span><span class="circ"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h12M8 2l5 5-5 5"/></svg></span></a>
 </div>
-<div class="acc-map curtain"><svg role="img" aria-label="地図のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#E4EBDF"/><path d="M0 220H800M0 420H800M220 0V600M560 0V600" stroke="#FFFFFF" stroke-width="26"/><rect x="0" y="0" width="800" height="110" fill="#CFE0EA"/><path d="M380 330c0-50 80-50 80 0 0 40-40 80-40 80s-40-40-40-80z" fill="#B0634C"/><circle cx="420" cy="328" r="14" fill="#FFFFFF"/></svg></div>
+<a class="acc-map curtain" href="https://share.google/84zyinBVIMUVmb944" target="_blank" rel="noopener" data-cursor="Map" aria-label="Googleマップで教会の場所を開く"><svg role="img" aria-label="地図のイラスト" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#E4EBDF"/><path d="M0 220H800M0 420H800M220 0V600M560 0V600" stroke="#FFFFFF" stroke-width="26"/><rect x="0" y="0" width="800" height="110" fill="#CFE0EA"/><path d="M380 330c0-50 80-50 80 0 0 40-40 80-40 80s-40-40-40-80z" fill="#B0634C"/><circle cx="420" cy="328" r="14" fill="#FFFFFF"/></svg></a>
 </div>
 </div>
 </section>

@@ -32,10 +32,9 @@
   },
   "tel": "092-707-1721",
   "email": "fukuokachuochurch@gmail.com",
-  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%95%B7%E6%B5%9C3-1-8",
+  "map_url": "https://share.google/84zyinBVIMUVmb944",
   "map_embed": "https://maps.google.com/maps?q=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%95%B7%E6%B5%9C3-1-8&t=m&z=18&output=embed&iwloc=near",
   "access_unknown": [
-    "最寄り駅と徒歩分数（現サイトに記載なし）",
     "駐車場の有無（現サイトに記載なし）"
   ],
   "schedule": [
@@ -146,5 +145,13 @@
       "summary": "西南地方会の範囲（九州・山口の一部・沖縄）、所属11教会、年間行事（1月正初査経会、4月総会、夏期修養会、12月クリスマス連合音楽礼拝）。"
     }
   },
-  "personal_data_note": "現サイトの教会紹介ページには役員・執事の個人名一覧（教会組織、堂会及び諸職会）がある。新サイトに載せるかは教会に確認し、確認が取れるまで掲載しない。"
+  "personal_data_note": "現サイトの教会紹介ページには役員・執事の個人名一覧（教会組織、堂会及び諸職会）がある。新サイトに載せるかは教会に確認し、確認が取れるまで掲載しない。",
+  "map_url_note": "2026-12-16 依頼者指定のGoogleマップ共有リンク",
+  "nearest_station": {
+    "ja": "地下鉄空港線「天神駅」から徒歩12分",
+    "ko": "지하철 공항선 텐진역에서 도보 12분",
+    "source": "依頼者より（2026-12-16）"
+  },
+  "email_display": false,
+  "email_note": "依頼者の指示（2026-12-16）でサイト上にメールアドレスは表記しない"
 }
