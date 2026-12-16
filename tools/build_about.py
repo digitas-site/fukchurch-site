@@ -57,7 +57,7 @@ EXTRA_CSS = """
 /* timeline */
 .decades{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 40px;padding:0;list-style:none}
 .decades a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:15px;transition:background .4s,color .4s,border-color .4s}
-.decades a:hover,.decades a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.decades a:hover,.decades a.on{background:var(--accent);color:#FFFFFF;border-color:var(--accent)}
 .tl{list-style:none;margin:0;padding:0;position:relative}
 .tl::before{content:"";position:absolute;left:104px;top:0;bottom:0;width:1px;background:var(--line)}
 .tl-y{display:grid;grid-template-columns:104px 1fr;gap:0 32px;padding:28px 0;scroll-margin-top:120px}
@@ -181,7 +181,7 @@ def about(tpl: str) -> str:
 </div>
 </section>
 """
-    page = head(tpl, "教会について｜福岡中央教会", "在日大韓基督教会 福岡中央教会の概要、牧師のごあいさつ、所属する教団と地方会、1985年からの歩み。")
+    page = head(tpl, "教会について｜在日大韓基督教会 福岡中央教会", "在日大韓基督教会 福岡中央教会の概要、牧師のごあいさつ、所属する教団と地方会、1985年からの歩み。")
     page = replace_main(page, inner)
     # 年代ボタン：見ている年代に印を付ける（動きを止める設定でも問題ない、色の切り替えだけ）
     script = """<script>
@@ -202,7 +202,7 @@ def notfound(tpl: str) -> str:
 <div style="margin-top:40px">{more("index.html", "トップページへ　홈으로")}</div>
 </div></div>
 """
-    page = head(tpl, "ページが見つかりません｜福岡中央教会", "お探しのページは見つかりませんでした。")
+    page = head(tpl, "ページが見つかりません｜在日大韓基督教会 福岡中央教会", "お探しのページは見つかりませんでした。")
     page = replace_main(page, inner)
     # GitHub Pages の 404 はどの階層でも同じファイルを返すので、リンクを絶対パス化しない代わりに <base> は付けない。
     return page

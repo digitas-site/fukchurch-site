@@ -4,16 +4,14 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>福岡中央教会｜在日大韓基督教会</title>
+<title>在日大韓基督教会 福岡中央教会</title>
 <meta name="description" content="福岡市中央区長浜の在日大韓基督教会 福岡中央教会。日本語と韓国語で礼拝をささげています。初めての方も歓迎します。">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+KR:wght@400;500&display=swap">
 <style>
-:root{--bg:#F6F4F0;--bg2:#ECE8E1;--ink:#24221F;--muted:#69645D;--line:#D8D3CB;--accent:#8A6E52;--inv:#F6F4F0;--cur:#FFFFFF;
+:root{--bg:#FFFCF7;--bg2:#F6EFE4;--ink:#4A3F35;--muted:#7A6C5D;--line:#E9E0D3;--accent:#A87C50;--inv:#FFFCF7;--cur:#FFFFFF;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1C1B19;--bg2:#252320;--ink:#EDE9E2;--muted:#ABA49A;--line:#3A3733;--accent:#C9AC8C;--inv:#1C1B19;--cur:#FFFFFF;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1C1B19;--bg2:#252320;--ink:#EDE9E2;--muted:#ABA49A;--line:#3A3733;--accent:#C9AC8C;--inv:#1C1B19;--cur:#FFFFFF;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic',sans-serif;font-size:16px;line-height:2;letter-spacing:.05em;-webkit-font-smoothing:antialiased}
@@ -37,9 +35,9 @@ body.loaded .loader{clip-path:inset(0 0 100% 0)}
 .has-cursor,.has-cursor a,.has-cursor button{cursor:none}
 .cursor{width:40px;height:40px;margin:-20px 0 0 -20px;border:1px solid var(--cur);display:grid;place-items:center;transition:width .4s cubic-bezier(.2,.8,.2,1),height .4s cubic-bezier(.2,.8,.2,1),margin .4s cubic-bezier(.2,.8,.2,1),background .4s,border-color .4s}
 .cursor-dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--cur)}
-.cursor .lbl{font-family:'Marcellus',serif;font-size:13px;letter-spacing:.1em;color:var(--bg);white-space:nowrap;opacity:0;transition:opacity .3s}
+.cursor .lbl{font-family:'Marcellus',serif;font-size:13px;letter-spacing:.1em;color:#FFFFFF;white-space:nowrap;opacity:0;transition:opacity .3s}
 .cursor.is-link{width:64px;height:64px;margin:-32px 0 0 -32px;background:color-mix(in srgb,var(--cur) 12%,transparent);border-color:transparent}
-.cursor.is-label{width:96px;height:96px;margin:-48px 0 0 -48px;background:var(--ink);border-color:var(--ink);mix-blend-mode:normal}
+.cursor.is-label{width:96px;height:96px;margin:-48px 0 0 -48px;background:var(--accent);border-color:var(--accent);mix-blend-mode:normal}
 .cursor.is-label .lbl{opacity:1}
 .cursor.is-down{transform-origin:center}
 .cursor-dot.hide{opacity:0!important}
@@ -85,7 +83,7 @@ body.menu-open .menu li a{transform:none}
 .slide.on{opacity:1}
 .slide svg{transform:scale(1.12);transition:transform 8s linear}
 .slide.on svg{transform:scale(1)}
-.hero::after{content:"";position:absolute;inset:0;background:rgba(20,18,16,.32)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(70,50,30,.30) 0%,rgba(70,50,30,0) 22%),linear-gradient(to top,rgba(70,50,30,.55) 0%,rgba(70,50,30,.10) 55%,rgba(70,50,30,0) 100%)}
 .hero-copy{position:absolute;z-index:2;left:max(32px,6vw);bottom:max(80px,12vh);display:flex;flex-direction:column;gap:14px}
 .hero h1{margin:0;font-weight:500;font-size:clamp(36px,6.4vw,84px);line-height:1.35;letter-spacing:.14em}
 .hero .en{font-size:clamp(18px,2vw,26px)}
@@ -128,7 +126,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 .more{display:inline-flex;align-items:center;gap:18px;padding:12px 0;font-family:'Marcellus',serif;font-size:17px}
 .more .circ{width:52px;height:52px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:background .5s,border-color .5s,color .5s}
 .more .circ svg{width:14px;height:14px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.more:hover .circ{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.more:hover .circ{background:var(--accent);border-color:var(--accent);color:#FFFFFF}
 .more:hover .circ svg{transform:translateX(4px)}
 
 /* about */
@@ -179,7 +177,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 .card-title{margin:0;font-size:19px;font-weight:700;letter-spacing:.08em}
 .card-sub{margin:0;font-size:14px;color:var(--muted)}
 .progress{width:min(1200px,100% - 48px);margin:32px auto 0;height:1px;background:var(--line);position:relative}
-.progress i{position:absolute;left:0;top:0;height:100%;background:var(--ink);width:20%}
+.progress i{position:absolute;left:0;top:0;height:100%;background:var(--accent);width:20%}
 
 /* pastor */
 .pastor-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center}
@@ -207,19 +205,19 @@ section{padding:clamp(96px,14vw,180px) 0}
 @keyframes marq{to{transform:translateX(-50%)}}
 
 /* footer */
-.ft{position:relative;color:#F2EEE7;overflow:hidden;padding:clamp(80px,10vw,120px) 0 40px}
+.ft{position:relative;color:var(--ink);overflow:hidden;padding:clamp(80px,10vw,120px) 0 40px}
 .ft-bg{position:absolute;inset:0}
 .ft-bg>div{position:absolute;inset:0;opacity:0;transition:opacity 2s}
 .ft-bg>div.on{opacity:1}
-.ft-bg::after{content:"";position:absolute;inset:0;background:rgba(20,18,16,.5)}
+.ft-bg::after{content:"";position:absolute;inset:0;background:rgba(255,252,247,.86)}
 .ft-in{position:relative;display:flex;flex-direction:column;gap:56px}
 .ft-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px}
 .ft nav{display:grid;grid-template-columns:repeat(2,minmax(140px,1fr));gap:4px 40px}
 .ft nav a{padding:6px 0;opacity:.85}.ft nav a:hover{opacity:1}
 .sns{display:flex;gap:12px;flex-wrap:wrap}
-.sns a{border:1px solid rgba(242,238,231,.4);border-radius:999px;padding:10px 20px;font-size:14px;transition:background .4s,color .4s}
-.sns a:hover{background:#F2EEE7;color:#24221F}
-.ft small{opacity:.7}
+.sns a{border:1px solid var(--line);background:rgba(255,255,255,.6);border-radius:999px;padding:10px 20px;font-size:14px;transition:background .4s,color .4s}
+.sns a:hover{background:var(--accent);border-color:var(--accent);color:#FFFFFF}
+.ft small{opacity:1}
 
 .ko{display:block;font-family:'Noto Sans KR',sans-serif;font-size:.88em;color:var(--muted);letter-spacing:.02em;line-height:1.9;margin-top:.35em}
 .sec-hd h2 .kr,.ab-hd h2 .kr{margin-left:14px;letter-spacing:.04em}
@@ -233,6 +231,12 @@ section{padding:clamp(96px,14vw,180px) 0}
 .slide img{transform:scale(1.12);transition:transform 8s linear}.slide.on img{transform:scale(1)}
 .curtain img{transform:scale(1.2);transition:transform 2s cubic-bezier(.2,.8,.2,1)}.curtain.in img{transform:scale(1)}
 .feat-imgs img{transform:none}
+/* bright theme + name */
+.logo .org{font-size:11px;letter-spacing:.22em;opacity:.9;color:inherit}
+.hd.on-hero:not(.scrolled) .logo .org{color:#FFFFFF}
+.loader .org{display:block;text-align:center;font-size:.5em;letter-spacing:.24em;color:var(--muted);margin-bottom:6px}
+.contact .big{color:var(--accent)}
+::selection{background:#EBD9C2;color:var(--ink)}
 [data-magnetic]{display:inline-block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion: reduce){
 *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -243,12 +247,12 @@ section{padding:clamp(96px,14vw,180px) 0}
 </head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js');</script>
-<div class="loader" aria-hidden="true"><span>福岡中央教会<span class="kr">후쿠오카중앙교회</span></span></div>
+<div class="loader" aria-hidden="true"><span><span class="org">在日大韓基督教会</span>福岡中央教会<span class="kr">재일대한기독교회 후쿠오카중앙교회</span></span></div>
 <div class="cursor" aria-hidden="true"><span class="lbl"></span></div><div class="cursor-dot" aria-hidden="true"></div>
 
 <header class="hd on-hero" id="hd">
 <div class="hd-in">
-<a class="logo" href="#top"><b>福岡中央教会</b><small class="kr">후쿠오카중앙교회</small></a>
+<a class="logo" href="#top"><small class="org">在日大韓基督教会</small><b>福岡中央教会</b><small class="kr">재일대한기독교회 후쿠오카중앙교회</small></a>
 <nav class="gnav" aria-label="メインメニュー">
 <a class="en" href="#about">About</a><a class="en" href="#worship">Worship</a><a class="en" href="#message">Message</a><a class="en" href="#access">Access</a>
 </nav>
@@ -398,9 +402,10 @@ section{padding:clamp(96px,14vw,180px) 0}
 <div class="wrap ft-in">
 <div class="ft-top">
 <div style="display:flex;flex-direction:column;gap:8px">
-<span style="font-size:22px;letter-spacing:.16em">福岡中央教会</span>
-<span class="kr" style="font-size:14px;opacity:.8">후쿠오카중앙교회</span>
-<span style="font-size:14px;opacity:.8;line-height:2">〒810-0072 福岡市中央区長浜3丁目1-8<br>TEL 092-707-1721</span>
+<span style="font-size:13px;letter-spacing:.22em;color:var(--muted)">在日大韓基督教会</span>
+<span style="font-size:22px;letter-spacing:.16em;margin-top:-6px">福岡中央教会</span>
+<span class="kr" style="font-size:14px;color:var(--muted)">재일대한기독교회 후쿠오카중앙교회</span>
+<span style="font-size:14px;color:var(--muted);line-height:2">〒810-0072 福岡市中央区長浜3丁目1-8<br>TEL 092-707-1721</span>
 </div>
 <nav aria-label="フッターメニュー">
 <a class="en" href="#about">About</a><a class="en" href="#worship">Worship</a><a class="en" href="#features">Welcome</a><a class="en" href="#message">Message</a><a class="en" href="#pastor">Greeting</a><a class="en" href="about.html">History</a><a class="en" href="#access">Access</a>
@@ -412,7 +417,7 @@ section{padding:clamp(96px,14vw,180px) 0}
 <a href="https://m.facebook.com/chuochurch.fukuoka" target="_blank" rel="noopener">Facebook</a>
 <a href="https://cafe.naver.com/withfukuokachurch" target="_blank" rel="noopener">Naver Cafe</a>
 </div>
-<small class="en">© Fukuoka Chuo Church</small>
+<small class="en" style="color:var(--muted)">© Fukuoka Chuo Church, The Korean Christian Church in Japan</small>
 </div>
 </footer>
 

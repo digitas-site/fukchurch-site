@@ -120,7 +120,7 @@ def archive(items, current: str) -> str:
 
 def page(tpl: str, s: dict, items) -> str:
     desc = (s.get("intro") or "").replace("\n", " ")[:110]
-    return (tpl.replace("{{PAGE_TITLE}}", e(f'{s["title"]}｜説教ブログ｜福岡中央教会'))
+    return (tpl.replace("{{PAGE_TITLE}}", e(f'{s["title"]}｜説教ブログ｜在日大韓基督教会 福岡中央教会'))
                .replace("{{PAGE_DESC}}", e(desc))
                .replace("{{ARTICLE}}", article(s))
                .replace("{{ARCHIVE}}", archive(items, s["date"])))
