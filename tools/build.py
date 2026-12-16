@@ -12,6 +12,12 @@
   3. site/index.html の「Message」カード（最新5件）を差し替える
      （<!--SERMON-CARDS:START--> と <!--SERMON-CARDS:END--> の間だけを書き換える）
 
+任意の項目:
+  - image        … 写真（site/ からの相対パス）。カードと記事の頭に表示
+  - image_alt    … 写真の説明
+  - scripture.text_ko / translation_ko … 韓国語の聖書本文（日韓併記）
+  - sample: true … 表示確認用のサンプル。記事の頭とカードに「サンプル」と表示
+
 公開の安全装置: 次のどれかがあると、その記事は公開せずに止まる
   - 本文に「[要確認]」が残っている
   - scripture.verified が true でない（聖書本文を人が確認していない）
@@ -55,7 +61,7 @@ def problems(s: dict) -> list:
     sc = s.get("scripture") or {}
     if not sc.get("ref"):
         out.append("scripture.ref（聖書箇所）が空です")
-    if sc.get("text") and not sc.get("verified"):
+    if (sc.get("text") or sc.get("text_ko")) and not sc.get("verified"):
         out.append("scripture.verified が true ではありません（聖書本文を聖書と照らして確認してください）")
     if "[要確認]" in json.dumps(s, ensure_ascii=False):
         out.append("「[要確認]」が残っています")
@@ -86,19 +92,35 @@ def load(check_only: bool):
     return items, bad
 
 
+def read_min(s: dict) -> int:
+    txt = "".join([s.get("intro") or "", s.get("application") or ""] + [p.get("body") or "" for p in s.get("points") or []])
+    return max(1, round(len(re.sub(r"\s", "", txt)) / 500))
+
+
 def article(s: dict) -> str:
     sc = s.get("scripture") or {}
     tr = f"（{e(sc.get('translation'))}）" if sc.get("translation") else ""
-    out = [f'<div class="meta en rv"><span>{e(dot(s["date"]))}</span><span>{e(s.get("service") or "主日礼拝")}</span>'
-           f'<span>聖書：{e(sc.get("ref"))}</span><span>説教：{e(s["preacher"])}</span></div>',
-           f'<h1 class="rv">{e(s["title"])}</h1>']
-    if sc.get("text"):
-        out.append(f'<div class="verse rv"><small class="en">Today\'s Word</small><p>{e(sc["text"])}</p>'
-                   f'<small>{e(sc.get("ref"))}{tr}</small></div>')
+    out = []
+    if s.get("sample"):
+        out.append('<p class="sample-note rv"><b class="en">Sample</b>表示確認用のサンプル記事です。実際の礼拝で語られた説教ではありません。'
+                   '<span class="ko">표시 확인용 샘플 글입니다. 실제 예배에서 전해진 설교가 아닙니다.</span></p>')
+    out += [f'<div class="meta en rv"><span>{e(dot(s["date"]))}</span><span>{e(s.get("service") or "主日礼拝")}</span>'
+            f'<span>聖書：{e(sc.get("ref"))}</span><span>説教：{e(s["preacher"])}</span><span>約{read_min(s)}分で読めます</span></div>',
+            f'<h1 class="rv">{e(s["title"])}' + (f'<span class="kr">{e(s["title_ko"])}</span>' if s.get("title_ko") else "") + '</h1>']
+    if s.get("image"):
+        out.append(f'<figure class="post-img rv"><img src="{e(s["image"])}" alt="{e(s.get("image_alt"))}" decoding="async"></figure>')
+    if sc.get("text") or sc.get("text_ko"):
+        v = '<div class="verse rv"><small class="en">Today\'s Word</small>'
+        if sc.get("text"):
+            v += f'<p>{e(sc["text"])}</p><small>{e(sc.get("ref"))}{tr}</small>'
+        if sc.get("text_ko"):
+            trk = f"（{e(sc.get('translation_ko'))}）" if sc.get("translation_ko") else ""
+            v += f'<p class="kr v-ko">{e(sc["text_ko"])}</p><small class="kr">{e(sc.get("ref_ko") or sc.get("ref"))}{trk}</small>'
+        out.append(v + '</div>')
     out.append(f'<div class="rv"><h2>はじめに</h2>{paras(s["intro"])}</div>')
     for i, pt in enumerate(s.get("points") or [], 1):
-        out.append(f'<div class="rv"><h2>ポイント{i}　{e(pt.get("heading"))}</h2>{paras(pt.get("body"))}</div>')
-    out.append(f'<div class="rv"><h2>今週を生きるために</h2>{paras(s["application"])}</div>')
+        out.append(f'<div class="rv"><h2><span class="en pt-no">Point {i:02d}</span>{e(pt.get("heading"))}</h2>{paras(pt.get("body"))}</div>')
+    out.append(f'<div class="apply rv"><h2>今週を生きるために<span class="kr">이번 주를 살아가며</span></h2>{paras(s["application"])}</div>')
     if s.get("summary_ko"):
         out.append(f'<div class="kr-sum rv"><h2 class="kr">한국어 요약</h2>{paras(s["summary_ko"], "body kr")}</div>')
     yt = s.get("youtube_url") or YOUTUBE
@@ -114,7 +136,7 @@ def archive(items, current: str) -> str:
         if s["date"] == current:
             continue
         rows.append(f'<li><a href="sermon-{s["date"]}.html"><span><span class="en" style="color:var(--muted);font-size:13px;display:block">'
-                    f'{e(dot(s["date"]))}</span>{e(s["title"])}</span><span class="en">→</span></a></li>')
+                    f'{e(dot(s["date"]))}</span>{e(s["title"])}{"（サンプル）" if s.get("sample") else ""}</span><span class="en">→</span></a></li>')
     return "".join(rows) or '<li><a href="sermons.html"><span>まだ過去の記事はありません</span><span class="en">→</span></a></li>'
 
 
@@ -128,10 +150,14 @@ def page(tpl: str, s: dict, items) -> str:
 
 def card(s: dict, i: int) -> str:
     bg = CARD_BG[i % len(CARD_BG)]
-    pic = (f'<svg aria-hidden="true" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="{bg}"/>'
-           f'<path d="M260 380Q400 300 540 380V420Q400 340 260 420Z" fill="#FFFFFF"/><circle cx="{560 - i * 40}" cy="180" r="60" fill="#FBEFD3"/></svg>')
+    if s.get("image"):
+        pic = f'<img src="{e(s["image"])}" alt="" width="800" height="600" loading="lazy" decoding="async">'
+    else:
+        pic = (f'<svg aria-hidden="true" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="{bg}"/>'
+               f'<path d="M260 380Q400 300 540 380V420Q400 340 260 420Z" fill="#FFFFFF"/><circle cx="{560 - i * 40}" cy="180" r="60" fill="#FBEFD3"/></svg>')
+    tag = '<span class="card-tag en">Sample</span>' if s.get("sample") else ""
     ref = (s.get("scripture") or {}).get("ref", "")
-    return (f'\n<a class="card" href="sermon-{s["date"]}.html" data-cursor="Read">\n<div class="card-img">{pic}</div>\n'
+    return (f'\n<a class="card" href="sermon-{s["date"]}.html" data-cursor="Read">\n<div class="card-img">{pic}{tag}</div>\n'
             f'<div class="card-meta"><span class="en">{e(dot(s["date"]))}</span><span>{e(s.get("service") or "主日礼拝")}</span></div>\n'
             f'<p class="card-title">{e(s["title"])}</p><p class="card-sub">{e(ref)}</p></a>')
 
