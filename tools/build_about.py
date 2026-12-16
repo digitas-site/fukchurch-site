@@ -25,6 +25,7 @@ SITE = ROOT / "site"
 TEMPLATE = ROOT / "templates" / "sermon_page.html"
 church = json.loads((ROOT / "data" / "church.json").read_text(encoding="utf-8"))
 history = json.loads((ROOT / "data" / "history.json").read_text(encoding="utf-8"))
+greeting = json.loads((ROOT / "data" / "greeting.json").read_text(encoding="utf-8"))
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 ARROW = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 7h12M8 2l5 5-5 5"/></svg>'
@@ -48,6 +49,16 @@ EXTRA_CSS = """
 .facts dt{color:var(--muted)}.facts dd{margin:0}
 @media (max-width:600px){.facts div{grid-template-columns:1fr;gap:2px}}
 .note{font-size:14px;color:var(--muted);background:var(--bg2);padding:20px 24px;margin:0}
+.greet-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.greet-top>.ab-hd{grid-column:1/6}.greet-top>div:last-child{grid-column:6/13}
+@media (max-width:900px){.greet-top>.ab-hd,.greet-top>div:last-child{grid-column:1/-1}}
+.greet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
+@media (max-width:900px){.greet{grid-template-columns:1fr}}
+.letter{background:var(--bg);padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:1.1em;font-size:15.5px;line-height:2.1;border-top:2px solid var(--accent)}
+.letter p{margin:0}
+.letter.kr{font-family:'Noto Sans KR',sans-serif;letter-spacing:.01em;word-break:keep-all}
+.letter-lang{font-size:13px;letter-spacing:.2em;color:var(--accent);margin-bottom:.4em}
+.letter .sign{margin-top:1em;padding-top:1.2em;border-top:1px solid var(--line);text-align:right;color:var(--ink);font-weight:500}
 .org{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 @media (max-width:700px){.org{grid-template-columns:1fr}}
 .org-card{background:var(--bg2);padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;gap:16px}
@@ -88,6 +99,15 @@ def replace_main(tpl: str, inner: str) -> str:
 def more(href: str, label: str, ext: bool = False) -> str:
     t = ' target="_blank" rel="noopener"' if ext else ""
     return f'<a class="more rv" href="{e(href)}"{t}><span>{e(label)}</span><span class="circ">{ARROW}</span></a>'
+
+
+def letter(g: dict, label: str, lang: str) -> str:
+    """牧師のごあいさつ。文言は data/greeting.json のまま（段落の区切りだけ整える）。"""
+    sep = "" if lang == "ja" else " "
+    cls = "" if lang == "ja" else ' kr'
+    ps = "".join(f'<p>{e(sep.join(para))}</p>' for para in g["paragraphs"])
+    return (f'<article class="letter{cls} rv" lang="{lang}"><span class="letter-lang">{label}</span>'
+            f'{ps}<p class="sign">{e(g["signature"])}</p></article>')
 
 
 def timeline() -> str:
@@ -141,15 +161,15 @@ def about(tpl: str) -> str:
 </section>
 
 <section class="ab-sec" id="greeting" style="background:var(--bg2)">
-<div class="wrap ab-grid">
-<div class="ab-hd"><span class="en split">Greeting</span><h2>牧師のごあいさつ<span class="kr">목사 인사말</span></h2></div>
-<div class="ab-body">
-<p class="lead split">日本で暮らす、すべての方を<br>心から歓迎いたします。</p>
-<p class="lead-ko rv">일본에서 살아가는 모든 분을 진심으로 환영합니다.</p>
-<p class="body rv">{e(lt["pastor_greeting"]["summary"].split("。")[0])}。</p>
-<p class="note rv" style="background:var(--bg)">[ごあいさつの全文（日本語・韓国語）は、教会の了承をいただいてから掲載します]</p>
-<p class="rv" style="margin:0">{e(c["pastor"]["title_ja"])}　{e(c["pastor"]["name_ja"][0])} {e(c["pastor"]["name_ja"][1:])} <span class="kr" style="color:var(--muted);margin-left:8px">{e(c["pastor"]["name_ko"])}</span></p>
-{more(lt["pastor_greeting"]["source"], "現サイトで全文を読む", ext=True)}
+<div class="wrap">
+<div class="greet-top">
+<div class="ab-hd" style="position:static"><span class="en split">Greeting</span><h2>牧師のごあいさつ<span class="kr">목사 인사말</span></h2></div>
+<div><p class="lead split">日本で暮らす、すべての方を<br>心から歓迎いたします。</p>
+<p class="lead-ko rv">일본에서 살아가는 모든 분을 진심으로 환영합니다.</p></div>
+</div>
+<div class="greet">
+{letter(greeting["ja"], "日本語", "ja")}
+{letter(greeting["ko"], "한국어", "ko")}
 </div>
 </div>
 </section>
