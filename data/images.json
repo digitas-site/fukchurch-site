@@ -14,7 +14,8 @@
       "seen_on": "牧師挨拶",
       "suggest": "Greetingの牧師写真（小さいので高解像度版を教会に依頼）",
       "people": true,
-      "status": "人が写っている（牧師本人）。掲載の了承待ち"
+      "status": "デモで使用中（トップ「牧師より」）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/pastor.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/A3A5821_fix-1024x683.jpg",
@@ -29,56 +30,64 @@
       "seen_on": "トップ歩み・教会紹介",
       "suggest": "About 2枚目（聖歌隊）",
       "people": true,
-      "status": "人が写っている（聖歌隊）。掲載の了承待ち"
+      "status": "デモで使用中（トップ About の小さい写真）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/choir.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/1478434522921.jpg",
       "seen_on": "トップ歩み",
       "suggest": "ギャラリー",
       "people": true,
-      "status": "人が写っている（野外の子どもと大人）。掲載の了承待ち"
+      "status": "デモで使用中（教会の日々）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/outdoor.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/image1003.jpg",
       "seen_on": "トップ歩み・教会紹介",
       "suggest": "ギャラリー",
       "people": true,
-      "status": "人が写っている（礼拝中の会衆（後ろ姿）と牧師）。掲載の了承待ち"
+      "status": "デモで使用中（初めての方へ 01）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/worship.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/IMG_20161211_202636.jpg",
       "seen_on": "トップ歩み",
       "suggest": "ギャラリー（12月＝クリスマス期）",
       "people": true,
-      "status": "人が写っている（集合写真）。掲載の了承待ち"
+      "status": "デモで使用中（初めての方へ 02）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/group.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/KakaoTalk_20200117_074440723.jpg",
       "seen_on": "トップ歩み・教会紹介",
       "suggest": "ギャラリー",
       "people": true,
-      "status": "人が写っている（賛美する男性たち）。掲載の了承待ち"
+      "status": "デモで使用中（教会の日々）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/praise.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/KakaoTalk_20200623_140725049.jpg",
       "seen_on": "トップ歩み",
       "suggest": "ギャラリー",
       "people": true,
-      "status": "人が写っている（キムチ作りの女性たち）。掲載の了承待ち"
+      "status": "デモで使用中（教会の日々）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/kimchi.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/KakaoTalk_20200624_175339556.jpg",
       "seen_on": "トップ歩み",
       "suggest": "ギャラリー",
       "people": true,
-      "status": "人が写っている（集会の参加者）。掲載の了承待ち"
+      "status": "デモで使用中（教会の日々）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/gathering.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/P_20181223_135841_vHDR_Auto.jpg",
       "seen_on": "トップ歩み",
       "suggest": "ギャラリー（クリスマス期）",
       "people": true,
-      "status": "人が写っている（集会の参加者）。掲載の了承待ち"
+      "status": "デモで使用中（教会の日々）。2026-12-16 依頼者の指示。本番公開前に、写っている方の掲載について教会の了承を確認すること",
+      "local": "site/assets/photos/fellowship.webp"
     },
     {
       "url": "http://fukchurch.org/wp-content/uploads/2026/02/교회사진02-1024x797.jpg",
