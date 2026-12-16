@@ -17,7 +17,7 @@
 | `site/sermons.html` | 説教ブログ（中身は [ ] の仮置き） | build.py が上書きする |
 | `site/about.html` `site/404.html` | 教会紹介（概要・あいさつ・教団・年表）と404 | `tools/build_about.py` が data/ から生成。手で直さない |
 | `site/assets/img/kccj-emblem.*` | 在日大韓基督教会の紋章（依頼者提供、外側の背景のみ透過） | ヘッダー・読み込み画面・フッター・about の教団欄に表示。教団の一員である証として載せる |
-| `site/favicon.svg` | ファビコン（十字の簡単な図案） | 仮。教会ロゴを使うかは相談 |
+| `site/favicon-32.png` `favicon-48.png` `apple-touch-icon.png` | タブとホーム画面のアイコン（在日大韓基督教会の紋章） | 2026-12-16 依頼者の希望で仮の十字から紋章に変更 |
 | `templates/sermon_page.html` | 説教ページのひな形 | `{{ARTICLE}}` などを build.py が埋める |
 | `data/church.json` | 現サイトから集めた事実（礼拝時間、住所、連絡先、SNS、牧師名など） | 取得日 2026-12-16 |
 | `data/greeting.json` | 牧師のごあいさつ全文（日・韓） | 2026-12-16 依頼者の指示で原文のまま about.html に掲載。文言は変えない。段落分けのみ整えた |
