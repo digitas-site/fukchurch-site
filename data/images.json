@@ -1,0 +1,75 @@
+{
+  "_note": "現サイトで使われている写真。Claude Codeでダウンロードして site/assets/photos/ に置き、イラストと差し替える。写っている人の掲載可否は教会に確認すること。",
+  "items": [
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/A3A5823-scaled.jpg",
+      "seen_on": "トップの各セクション背景",
+      "suggest": "トップのスライド1枚目"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/A3A5884-scaled-e1770757353820-245x300.jpg",
+      "seen_on": "牧師挨拶",
+      "suggest": "Greetingの牧師写真（小さいので高解像度版を教会に依頼）"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/A3A5821_fix-1024x683.jpg",
+      "seen_on": "教会紹介",
+      "suggest": "トップのスライド／About"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/교회-찬양대02.jpg",
+      "seen_on": "トップ歩み・教会紹介",
+      "suggest": "About 2枚目（聖歌隊）"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/1478434522921.jpg",
+      "seen_on": "トップ歩み",
+      "suggest": "ギャラリー"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/image1003.jpg",
+      "seen_on": "トップ歩み・教会紹介",
+      "suggest": "ギャラリー"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/IMG_20161211_202636.jpg",
+      "seen_on": "トップ歩み",
+      "suggest": "ギャラリー（12月＝クリスマス期）"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/KakaoTalk_20200117_074440723.jpg",
+      "seen_on": "トップ歩み・教会紹介",
+      "suggest": "ギャラリー"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/KakaoTalk_20200623_140725049.jpg",
+      "seen_on": "トップ歩み",
+      "suggest": "ギャラリー"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/KakaoTalk_20200624_175339556.jpg",
+      "seen_on": "トップ歩み",
+      "suggest": "ギャラリー"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/P_20181223_135841_vHDR_Auto.jpg",
+      "seen_on": "トップ歩み",
+      "suggest": "ギャラリー（クリスマス期）"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/교회사진02-1024x797.jpg",
+      "seen_on": "教会紹介",
+      "suggest": "Features"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/2026/02/logo_kccj.jpg",
+      "seen_on": "教会紹介",
+      "suggest": "教団ロゴ（掲載は教団規定を確認）"
+    },
+    {
+      "url": "http://fukchurch.org/wp-content/uploads/elementor/thumbs/logo-rj01tpdl0r4msrr40wtsvsstmlu5s759g33lia1hw8.png",
+      "seen_on": "ヘッダー",
+      "suggest": "教会ロゴ（新デザインで使うか要相談）"
+    }
+  ]
+}

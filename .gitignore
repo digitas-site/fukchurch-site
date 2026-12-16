@@ -1,0 +1,12 @@
+# 録音と文字起こしは公開リポジトリに載せない（祈祷課題や個人名が入るため）
+inbox/
+transcripts/
+*.m4a
+*.mp3
+*.wav
+*.mp4
+.venv/
+__pycache__/
+.DS_Store
+# 下書きは承認まで公開しない（承認後に content/sermons/ へ移す）
+content/drafts/

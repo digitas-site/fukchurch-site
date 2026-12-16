@@ -1,0 +1,150 @@
+{
+  "_source": "https://fukchurch.org/ （2026-12-16 取得）",
+  "name": {
+    "ja": "福岡中央教会",
+    "ko": "후쿠오카중앙교회",
+    "en": "Fukuoka Chuo Church",
+    "full_ja": "在日大韓基督教会 福岡中央教会"
+  },
+  "founded": "1985-07-07",
+  "denomination": {
+    "ja": "在日大韓基督教会（KCCJ）",
+    "ko": "재일대한기독교회",
+    "regional": {
+      "ja": "西南地方会",
+      "ko": "서남지방회"
+    },
+    "urls": {
+      "kccj": "https://kccj.jp",
+      "seinan": "https://kccj.jp/local_seinan.php"
+    }
+  },
+  "pastor": {
+    "title_ja": "担任牧師",
+    "name_ja": "辛治善",
+    "name_ko": "신치선",
+    "since": "2018-07（沿革より）"
+  },
+  "address": {
+    "postal": "810-0072",
+    "ja": "福岡県福岡市中央区長浜3丁目1-8",
+    "short": "福岡市中央区長浜3-1-8"
+  },
+  "tel": "092-707-1721",
+  "email": "fukuokachuochurch@gmail.com",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%95%B7%E6%B5%9C3-1-8",
+  "map_embed": "https://maps.google.com/maps?q=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%95%B7%E6%B5%9C3-1-8&t=m&z=18&output=embed&iwloc=near",
+  "access_unknown": [
+    "最寄り駅と徒歩分数（現サイトに記載なし）",
+    "駐車場の有無（現サイトに記載なし）"
+  ],
+  "schedule": [
+    {
+      "ja": "主日礼拝 1部",
+      "ko": "주일 1부 예배",
+      "day": "日曜",
+      "time": "9:30"
+    },
+    {
+      "ja": "教会学校",
+      "ko": "교회학교",
+      "day": "日曜",
+      "time": "10:30"
+    },
+    {
+      "ja": "主日礼拝 2部",
+      "ko": "주일 2부 예배",
+      "day": "日曜",
+      "time": "11:00"
+    },
+    {
+      "ja": "主日午後礼拝",
+      "ko": "주일 오후 예배",
+      "day": "日曜",
+      "time": "13:30"
+    },
+    {
+      "ja": "水曜礼拝",
+      "ko": "수요 예배",
+      "day": "水曜",
+      "time": "19:30"
+    },
+    {
+      "ja": "青年会礼拝",
+      "ko": "청년회 예배",
+      "day": "土曜",
+      "time": "19:30"
+    },
+    {
+      "ja": "早朝祈祷会",
+      "ko": "새벽 기도회",
+      "day": "火〜土（日・月休み）",
+      "time": "5:30"
+    }
+  ],
+  "schedule_warning": "牧師挨拶の本文には『コロナのため現在は主日2部（11:00）のみ』とある。集会案内と矛盾。公開前に教会へ確認すること。",
+  "languages": [
+    "日本語",
+    "韓国語（説教は両言語）"
+  ],
+  "members_background": "日本生まれの韓国籍の方、韓国から来られた方、日本国籍の方など",
+  "community": [
+    {
+      "ja": "一般部",
+      "ko": "일반부"
+    },
+    {
+      "ja": "女性会",
+      "ko": "여성회"
+    },
+    {
+      "ja": "青年会",
+      "ko": "청년회"
+    }
+  ],
+  "sns": {
+    "youtube": "https://www.youtube.com/channel/UCvT4we_DUOTJrDzo_u7gYMg",
+    "facebook": "https://m.facebook.com/chuochurch.fukuoka",
+    "instagram": "https://www.instagram.com/fcc.friends",
+    "naver_cafe": "https://cafe.naver.com/withfukuokachurch"
+  },
+  "legacy_pages": {
+    "home": "https://fukchurch.org/",
+    "sermons_board": "https://fukchurch.org/reference/",
+    "intro": "https://fukchurch.org/intro/",
+    "access": "https://fukchurch.org/access/",
+    "community": "https://fukchurch.org/%ec%bb%a4%eb%ae%a4%eb%8b%88%ed%8b%b0-%e3%82%b3%e3%83%9f%e3%83%a5%e3%83%8b%e3%83%86%e3%82%a3%e3%83%bc/"
+  },
+  "long_texts": {
+    "_note": "長文は転記していない。本文が必要なときは、教会の了承を得たうえで source のページから取得して使うこと。",
+    "pastor_greeting": {
+      "source": "https://fukchurch.org/",
+      "langs": [
+        "ko",
+        "ja"
+      ],
+      "summary": "創立年と所属教団、日本で暮らすすべての人を歓迎すること、多様な背景の信徒が集うこと、説教が日韓両言語であること、礼拝時間を紹介する挨拶。異端に属する人は受け入れない旨の一文と、コロナで2部礼拝のみとする古い記述を含む。"
+    },
+    "35th_anniversary": {
+      "source": "https://fukchurch.org/intro/",
+      "summary": "創立35周年の感謝と、信仰が受け継がれる教会でありたいという願い。長老の言葉の引用を含む。"
+    },
+    "kccj_about": {
+      "source": "https://fukchurch.org/intro/",
+      "langs": [
+        "ko",
+        "ja"
+      ],
+      "summary": "在日大韓基督教会の成り立ち（1908年東京教会設立〜戦後の再出発）と特徴（マイノリティ性・エキュメニカル性・多様性）。辛治善牧師によるまとめ。"
+    },
+    "seinan_about": {
+      "source": "https://fukchurch.org/intro/",
+      "langs": [
+        "ko",
+        "ja"
+      ],
+      "summary": "西南地方会の範囲（九州・山口の一部・沖縄）、所属11教会、年間行事（1月正初査経会、4月総会、夏期修養会、12月クリスマス連合音楽礼拝）。"
+    }
+  },
+  "personal_data_note": "現サイトの教会紹介ページには役員・執事の個人名一覧（教会組織、堂会及び諸職会）がある。新サイトに載せるかは教会に確認し、確認が取れるまで掲載しない。"
+}
