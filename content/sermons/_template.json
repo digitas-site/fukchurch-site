@@ -3,25 +3,36 @@
   "date": "2026-12-20",
   "service": "主日礼拝",
   "title": "[説教タイトル]",
+  "title_ko": "[설교 제목]",
   "preacher": "辛治善 牧師",
+  "preacher_ko": "신치선 목사",
   "scripture": {
     "ref": "[書名 ◯章◯〜◯節]",
+    "ref_ko": "[예: 요한복음 3:16]",
     "text": "[説教で朗読された聖書の言葉]",
     "translation": "[訳名：例 口語訳／新共同訳／개역개정]",
-    "verified": false
+    "verified": false,
+    "text_ko": "[韓国語の聖書本文（任意）]",
+    "translation_ko": "[예: 개역개정]"
   },
   "intro": "[はじめに。2〜3文]",
+  "intro_ko": "[들어가며（任意：韓国語の全文。書くときは各項目すべてに）]",
   "points": [
     {
       "heading": "[小見出し1]",
-      "body": "[本文。2〜4文。段落は空行で区切る]"
+      "body": "[本文。2〜4文。段落は空行で区切る]",
+      "heading_ko": "[소제목（任意）]",
+      "body_ko": "[본문（任意）]"
     },
     {
       "heading": "[小見出し2]",
-      "body": "[本文]"
+      "body": "[本文]",
+      "heading_ko": "[소제목（任意）]",
+      "body_ko": "[본문（任意）]"
     }
   ],
   "application": "[今週を生きるために。1〜2文]",
+  "application_ko": "[이번 주를 살아가며（任意）]",
   "summary_ko": "[한국어 요약 2〜3문장]",
   "youtube_url": "",
   "status": "draft",

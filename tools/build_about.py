@@ -100,7 +100,7 @@ def replace_main(tpl: str, inner: str) -> str:
 
 def more(href: str, label: str, ext: bool = False) -> str:
     t = ' target="_blank" rel="noopener"' if ext else ""
-    return f'<a class="more rv" href="{e(href)}"{t}><span>{e(label)}</span><span class="circ">{ARROW}</span></a>'
+    return f'<a class="more rv" href="{e(href)}"{t}><span>{label}</span><span class="circ">{ARROW}</span></a>'
 
 
 def letter(g: dict, label: str, lang: str) -> str:
@@ -151,12 +151,12 @@ def about(tpl: str) -> str:
 <dl class="facts rv">
 <div><dt>名称<span class="ko">명칭</span></dt><dd>{e(c["name"]["full_ja"])}<br><span class="kr" style="color:var(--muted)">{e(c["denomination"]["ko"])} {e(c["name"]["ko"])}</span></dd></div>
 <div><dt>創立<span class="ko">창립</span></dt><dd>{founded_ja}<span class="ko">{int(founded[0])}년 {int(founded[1])}월 {int(founded[2])}일</span></dd></div>
-<div><dt>所属<span class="ko">소속</span></dt><dd>{e(c["denomination"]["ja"])} {e(c["denomination"]["regional"]["ja"])}</dd></div>
+<div><dt>所属<span class="ko">소속</span></dt><dd>{e(c["denomination"]["ja"])} {e(c["denomination"]["regional"]["ja"])}<span class="ko">재일대한기독교회(KCCJ) 서남지방회</span></dd></div>
 <div><dt>{e(c["pastor"]["title_ja"])}<span class="ko">담임목사</span></dt><dd>{e(c["pastor"]["name_ja"][0])} {e(c["pastor"]["name_ja"][1:])} 牧師 <span class="kr" style="color:var(--muted);margin-left:6px">{e(c["pastor"]["name_ko"])}</span></dd></div>
 <div><dt>礼拝のことば<span class="ko">예배 언어</span></dt><dd>{langs}（説教は両方のことばで）<span class="ko">일본어・한국어 (설교는 두 언어로)</span></dd></div>
 <div><dt>集う人々<span class="ko">함께하는 사람들</span></dt><dd>{e(c["members_background"])}<span class="ko">일본에서 태어난 한국 국적의 분, 한국에서 오신 분, 일본 국적의 분 등</span></dd></div>
-<div><dt>所在地<span class="ko">주소</span></dt><dd>〒{e(c["address"]["postal"])} {e(c["address"]["ja"])}<br>TEL <a href="tel:{c["tel"].replace("-", "")}">{e(c["tel"])}</a></dd></div>
-<div><dt>最寄り駅<span class="ko">가까운 역</span></dt><dd>{e(c["nearest_station"]["ja"])}<span class="ko">{e(c["nearest_station"]["ko"])}</span><a href="{e(c["map_url"])}" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;border-bottom:1px solid currentColor;font-family:inherit">Googleマップで見る</a></dd></div>
+<div><dt>所在地<span class="ko">주소</span></dt><dd>〒{e(c["address"]["postal"])} {e(c["address"]["ja"])}<span class="ko">{e(c["address"]["ko"])}</span>TEL <a href="tel:{c["tel"].replace("-", "")}">{e(c["tel"])}</a></dd></div>
+<div><dt>最寄り駅<span class="ko">가까운 역</span></dt><dd>{e(c["nearest_station"]["ja"])}<span class="ko">{e(c["nearest_station"]["ko"])}</span><a href="{e(c["map_url"])}" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;border-bottom:1px solid currentColor;font-family:inherit">Googleマップで見る　<span class="kr">구글 지도에서 보기</span></a></dd></div>
 <div><dt>駐車場<span class="ko">주차장</span></dt><dd>{e(c["parking"]["ja"])}<span class="ko">{e(c["parking"]["ko"])}</span></dd></div>
 </dl>
 {more("index.html#worship", "礼拝のご案内　예배 안내")}
@@ -185,12 +185,12 @@ def about(tpl: str) -> str:
 <div class="org">
 <div class="org-card rv"><span class="en" style="display:flex;align-items:center;gap:14px"><img src="assets/img/kccj-emblem.webp" alt="在日大韓基督教会の紋章" width="97" height="120" style="width:auto;height:44px" loading="lazy" decoding="async">KCCJ</span><h3>{e(c["denomination"]["ja"])}</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">{e(c["denomination"]["ko"])}</p>
 <p class="body">1908年の東京での教会設立に始まり、戦後に新たな歩みを始めた教団です。マイノリティとしての歩み、教派をこえた交わり、多様性を大切にしています。<span class="ko">1908년 도쿄에서의 교회 설립으로 시작되어, 전후에 새로운 출발을 한 교단입니다. 소수자로서의 걸음, 교파를 넘어선 교제, 다양성을 소중히 여깁니다.</span></p>
-{more(c["denomination"]["urls"]["kccj"], "教団のサイト", ext=True)}</div>
+{more(c["denomination"]["urls"]["kccj"], '教団のサイト　<span class="kr">교단 홈페이지</span>', ext=True)}</div>
 <div class="org-card rv"><span class="en">Seinan</span><h3>{e(c["denomination"]["regional"]["ja"])}</h3><p class="kr" style="margin:0;color:var(--muted);font-size:14px">{e(c["denomination"]["regional"]["ko"])}</p>
 <p class="body">九州・山口の一部・沖縄の11の教会が集う地方会です。1月の正初査経会、4月の総会、夏期修養会、12月のクリスマス連合音楽礼拝などを、ともに行っています。<span class="ko">규슈・야마구치 일부・오키나와의 11개 교회가 함께하는 지방회입니다. 1월 정초사경회, 4월 총회, 하계수양회, 12월 성탄 연합음악예배 등을 함께 하고 있습니다.</span></p>
-{more(c["denomination"]["urls"]["seinan"], "地方会のページ", ext=True)}</div>
+{more(c["denomination"]["urls"]["seinan"], '地方会のページ　<span class="kr">지방회 페이지</span>', ext=True)}</div>
 </div>
-<p class="note rv">[教団・地方会の紹介文（辛治善牧師によるまとめ）の全文は、教会の了承をいただいてから掲載します]</p>
+<p class="note rv">[教団・地方会の紹介文（辛治善牧師によるまとめ）の全文は、教会の了承をいただいてから掲載します]<span class="ko">[교단・지방회 소개글(신치선 목사 정리)의 전문은 교회의 승낙을 받은 후 게재합니다]</span></p>
 </div>
 </div>
 </section>
@@ -205,7 +205,7 @@ def about(tpl: str) -> str:
 </div>
 </section>
 """
-    page = head(tpl, "教会について｜在日大韓基督教会 福岡中央教会", "在日大韓基督教会 福岡中央教会の概要、牧師のごあいさつ、所属する教団と地方会、1985年からの歩み。")
+    page = head(tpl, "教会について・교회 소개｜在日大韓基督教会 福岡中央教会", "在日大韓基督教会 福岡中央教会の概要、牧師のごあいさつ、所属する教団と地方会、1985年からの歩み。")
     page = replace_main(page, inner)
     # 年代ボタン：見ている年代に印を付ける（動きを止める設定でも問題ない、色の切り替えだけ）
     script = """<script>
@@ -226,7 +226,7 @@ def notfound(tpl: str) -> str:
 <div style="margin-top:40px">{more("index.html", "トップページへ　홈으로")}</div>
 </div></div>
 """
-    page = head(tpl, "ページが見つかりません｜在日大韓基督教会 福岡中央教会", "お探しのページは見つかりませんでした。")
+    page = head(tpl, "ページが見つかりません・페이지를 찾을 수 없습니다｜在日大韓基督教会 福岡中央教会", "お探しのページは見つかりませんでした。")
     page = replace_main(page, inner)
     # GitHub Pages の 404 はどの階層でも同じファイルを返すので、リンクを絶対パス化しない代わりに <base> は付けない。
     return page
