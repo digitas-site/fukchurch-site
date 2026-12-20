@@ -78,6 +78,8 @@ EXTRA_CSS = """
 .tl-y ul{list-style:none;margin:0;padding:0 0 0 8px;display:flex;flex-direction:column;gap:6px}
 .tl-y li{display:grid;grid-template-columns:3.2em 1fr;gap:8px}
 .tl-y li .m{font-family:'Marcellus',serif;color:var(--muted)}
+.tl-y li .ko{font-size:.86em;margin-top:0;line-height:1.7}
+.tl-y ul{gap:10px}
 .tl-y li.chk{display:block;font-size:13px;color:var(--accent);margin-top:4px}
 @media (max-width:600px){.tl::before{left:0}.tl-y{grid-template-columns:1fr;padding-left:24px}.tl-y .yr::after{left:-28px;right:auto}}
 </style>
@@ -116,12 +118,14 @@ def timeline() -> str:
     nav = "".join(f'<li><a href="#y{d if d > years[0]["year"] else years[0]["year"]}" class="en">{d}s</a></li>' for d in decades)
     rows = []
     for y in years:
-        ev = "".join(f'<li><span class="m">{int(x["month"]):02d}</span><span>{e(x["text"])}</span></li>' for x in y["events"])
-        chk = ('<li class="chk">※この年の記録は現在、教会に確認しています。</li>'
+        ev = "".join(f'<li><span class="m">{int(x["month"]):02d}</span><span>{e(x["text"])}'
+                     + (f'<span class="ko" lang="ko">{e(x["text_ko"])}</span>' if x.get("text_ko") else "")
+                     + '</span></li>' for x in y["events"])
+        chk = ('<li class="chk">※この年の記録は現在、教会に確認しています。<span class="ko">※이 해의 기록은 현재 교회에 확인하고 있습니다.</span></li>'
                if y["year"] in UNCONFIRMED_YEARS else "")
         rows.append(f'<li class="tl-y rv" id="y{y["year"]}"><span class="yr">{y["year"]}</span><ul>{ev}{chk}</ul></li>')
     # 2021年以降の記録は現サイトにない
-    rows.append('<li class="tl-y rv" id="y2021"><span class="yr">2021–</span><ul><li><span class="m">—</span><span>[2021年以降の歩みは準備中です]</span></li></ul></li>')
+    rows.append('<li class="tl-y rv" id="y2021"><span class="yr">2021–</span><ul><li><span class="m">—</span><span>[2021年以降の歩みは準備中です]<span class="ko">[2021년 이후의 발자취는 준비 중입니다]</span></span></li></ul></li>')
     return f'<ul class="decades" aria-label="年代で移動">{nav}</ul><ol class="tl">{"".join(rows)}</ol>'
 
 
@@ -195,7 +199,7 @@ def about(tpl: str) -> str:
 <div class="wrap ab-grid">
 <div class="ab-hd"><span class="en split">History</span><h2>教会の歩み<span class="kr">교회 연혁</span></h2></div>
 <div class="ab-body">
-<p class="body rv">{founded[0]}年の創立から{history["years"][0]["year"]}年までの、おもな出来事です。（現サイト「35年の歩み」より）<span class="ko">창립부터 2020년까지의 주요 발자취입니다. 연혁의 한국어판은 준비 중입니다.</span></p>
+<p class="body rv">{founded[0]}年の創立から{history["years"][0]["year"]}年までの、おもな出来事です。（現サイト「35年の歩み」より）<span class="ko">창립부터 2020년까지의 주요 발자취입니다. (기존 홈페이지 「35년의 발자취」에서)</span></p>
 {timeline()}
 </div>
 </div>
