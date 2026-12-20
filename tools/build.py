@@ -18,13 +18,15 @@
   - scripture.text_ko / translation_ko … 韓国語の聖書本文（日韓併記）
   - sample: true … 表示確認用のサンプル。記事の頭とカードに「サンプル」と表示
   - title_ko / preacher_ko / scripture.ref_ko … 韓国語のタイトル・説教者・聖書箇所
-  - intro_ko / points[].heading_ko / points[].body_ko / application_ko
-                 … 韓国語の全文。あるときは日本語の各段落の下に添え、「한국어 요약」は出さない
+  - intro_ko / points[].heading_ko / points[].body_ko / application_ko / title_ko
+                 … 韓国語の全文（必須。2026-12-20 依頼者の決定で全文併記）。日本語の各段落の下に添える
+  - summary_ko   … 以前の形式（韓国語の短いまとめ）。全文がない古い記事でだけ表示
 
 公開の安全装置: 次のどれかがあると、その記事は公開せずに止まる
   - 本文に「[要確認]」が残っている
   - scripture.verified が true でない（聖書本文を人が確認していない）
   - approved_by（承認した人）が空
+  - 韓国語の全文（title_ko・intro_ko・各 point の heading_ko/body_ko・application_ko）が欠けている
 """
 import argparse
 import html
@@ -89,6 +91,14 @@ def problems(s: dict) -> list:
         out.append("scripture.verified が true ではありません（聖書本文を聖書と照らして確認してください）")
     if "[要確認]" in json.dumps(s, ensure_ascii=False):
         out.append("「[要確認]」が残っています")
+    # 韓国語は全文を併記する（2026-12-20 依頼者の決定）
+    for k in ["title_ko", "intro_ko", "application_ko"]:
+        if not s.get(k):
+            out.append(f"{k}（韓国語）が空です")
+    for i, pt in enumerate(s.get("points") or [], 1):
+        for k in ["heading_ko", "body_ko"]:
+            if not pt.get(k):
+                out.append(f"points の {i} 番目の {k}（韓国語）が空です")
     if not s.get("approved_by"):
         out.append("approved_by（公開を承認した人）が空です")
     return out

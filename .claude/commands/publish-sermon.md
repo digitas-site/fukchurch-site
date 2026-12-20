@@ -12,6 +12,9 @@ argument-hint: <YYYY-MM-DD> <承認者名>
    - 「[要確認]」が残っている
    - `scripture.verified` が true でない → 「聖書本文を聖書（訳名）と照らして確認しましたか？」と聞き、ユーザーが確認済みと答えたときだけ true にする
    - 承認者名が引数にない
+   - 韓国語の全文（`title_ko` `intro_ko` 各 point の `heading_ko` `body_ko` `application_ko`）がそろっていない → 足りない項目を示して止まる
+   - 「韓国語の文も、韓国語のわかる方（牧師など）が確認しましたか？」と聞き、確認済みと答えたときだけ進む
+   - `scripture.text_ko` があるのに、韓国語の聖書と照らした確認が済んでいない（`verified` は日本語・韓国語の両方を確認してから true）
    - 信徒の個人名や病気などの私的な話が残っていないか、もう一度読む。見つけたら該当箇所を示して聞く
 3. `approved_by` に承認者名、`status` を "published" にして、ファイルを `content/sermons/<日付>.json` へ移す（drafts からは消す）。
 4. `python tools/build.py --check` → 問題がなければ `python tools/build.py`。

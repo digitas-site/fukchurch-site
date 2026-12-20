@@ -26,7 +26,7 @@
 | `data/legacy_sermons.json` | 旧「説教賛美」掲示板（103件）の情報 | 移行するか未定 |
 | `tools/transcribe.py` | 録音→文字起こし（faster-whisper、手元で処理） | 未実行（実音声でのテストが必要） |
 | `tools/build_about.py` | data/ → about.html と 404.html を生成 | 2026-12-16 作成 |
-| `tools/build.py` | 公開済み記事→ページ生成、トップのカード更新 | 任意項目 `image`（カードと記事の写真）、`title_ko`、`scripture.text_ko`/`translation_ko`（聖句の日韓併記）、`sample`（サンプル表示）に対応。2026-12-20：韓国語の全文（`intro_ko`・`points[].heading_ko/body_ko`・`application_ko`）、`preacher_ko` にも対応。全文があると日本語の各段落の下に韓国語を添え、「한국어 요약」は出さない |
+| `tools/build.py` | 公開済み記事→ページ生成、トップのカード更新 | 任意項目 `image`（カードと記事の写真）、`title_ko`、`scripture.text_ko`/`translation_ko`（聖句の日韓併記）、`sample`（サンプル表示）に対応。2026-12-20：韓国語の全文（`intro_ko`・`points[].heading_ko/body_ko`・`application_ko`）、`preacher_ko` にも対応。全文があると日本語の各段落の下に韓国語を添え、「한국어 요약」は出さない。2026-12-20 依頼者の決定で韓国語の全文を必須にした（欠けていると公開を止める） |
 | `tools/get_youtube_audio.sh` | 教会のYouTube配信から音声を取り出す | 未実行 |
 | `.claude/commands/sermon.md` | `/sermon`：説教の下書きを作る | |
 | `.claude/commands/publish-sermon.md` | `/publish-sermon`：確認済み記事を公開 | |
@@ -60,7 +60,7 @@
 
 1. 録音：スマホのボイスメモ等で説教を録音 → `inbox/2026-12-20.m4a` のように日付の名前で置く（YouTube配信があれば `tools/get_youtube_audio.sh` でも可）。
 2. `/sermon inbox/2026-12-20.m4a` → 文字起こし（`transcripts/`）と下書き（`content/drafts/2026-12-20.json`）ができる。
-3. 牧師（または担当者）が下書きを確認・修正。聖書本文を聖書と照らして確認。
+3. 牧師（または担当者）が下書きを確認・修正。聖書本文を聖書と照らして確認。**記事は日本語と韓国語の全文併記**（2026-12-20 依頼者の決定）なので、韓国語の文も韓国語のわかる方が確認する。
 4. `/publish-sermon 2026-12-20 <承認者名>` → ページ生成 → 確認後に push → 数分で公開。
 
 初回の準備：`python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`、ffmpeg を入れる（Mac は `brew install ffmpeg`）。文字起こしモデル large-v3 は初回に約3GBダウンロード。CPUだと1時間の録音で数十分かかるので、急ぐときは `--model medium`。
@@ -84,5 +84,6 @@
 - [ ] 写真の掲載可否、牧師の高解像度写真、礼拝堂の動画（トップ用・任意）
 - [ ] 教会（牧師・役員）からの公開の了承
 - [x] 牧師挨拶全文：依頼者の指示で原文のまま掲載（2026-12-16）。コロナのため2部のみとする一文は、依頼者の指示で日韓とも削除（2026-12-16）
-- [ ] 説教記事の確認・承認をする人（牧師本人か担当者か）
+- [x] 説教記事の韓国語：短いまとめでなく全文を併記する（2026-12-20 依頼者より）
+- [ ] 説教記事の確認・承認をする人（牧師本人か担当者か）。韓国語の確認も含む
 - [ ] 旧説教掲示板の扱い、本番ドメイン切り替えの時期と担当者
